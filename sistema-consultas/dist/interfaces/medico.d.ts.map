@@ -1,0 +1,1 @@
+{"version":3,"file":"medico.d.ts","sourceRoot":"","sources":["../../src/interfaces/medico.ts"],"names":[],"mappings":"AAAA,OAAO,KAAI,EAAE,aAAa,EAAE,MAAM,wBAAwB,CAAC;AAE3D,MAAM,WAAW,MAAM;IACnB,EAAE,EAAC,MAAM,CAAC;IACV,IAAI,EAAC,MAAM,CAAC;IACZ,GAAG,EAAC,MAAM,CAAC;IACX,aAAa,EAAE,aAAa,CAAC;IAC7B,KAAK,EAAE,OAAO,CAAC;CAClB"}

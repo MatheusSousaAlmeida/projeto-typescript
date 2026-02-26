@@ -1,8 +1,8 @@
-import { Consulta } from './interfaces/consulta';
-import { Medico } from './interfaces/medico';
-import { StatusConsulta } from './types/statusConsulta';
-import { Especialidade } from "./types/especialidade";
-import { Paciente } from "./types/paciente";
+import type{ Consulta } from './interfaces/consulta';
+import type{ Medico } from './interfaces/medico';
+import type{ StatusConsulta } from './types/statusConsulta';
+import type { Especialidade } from "./types/especialidade";
+import type{ Paciente } from "./types/paciente";
 
 const cardiologia: Especialidade = {
     id: 1,
@@ -65,7 +65,7 @@ function exibirConsulta(consulta: Consulta): string {
     });
     return `
     Consulta #${consulta.id}
-    Médico ${consulta.medico}
+    Médico: ${consulta.medico.nome}
     Paciente: ${consulta.paciente.nome}
     Especialidade: ${consulta.medico.especialidade.nome}
     Data: ${consulta.data.toLocaleDateString("pt-BR")}
@@ -73,3 +73,15 @@ function exibirConsulta(consulta: Consulta): string {
     Status: ${consulta.status}
     `;
 }
+
+const consulta1 = criarConsulta(
+    1,
+    medico1,
+    paciente1,
+    new Date(),
+    350
+);
+
+const consultaConfirmada = confirmarConsulta(consulta1);
+console.log(" ===== CONSULTA CONFIRMADA ==== ");
+console.log(exibirConsulta(consultaConfirmada))
